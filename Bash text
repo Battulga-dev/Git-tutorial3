@@ -1,0 +1,931 @@
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~
+$ cd  desktop/git-tutorial3
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3
+$ git init
+Initialized empty Git repository in C:/Users/Tech Mech/Desktop/Git-tutorial3/.git/
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git add .
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git commit -m "version1"
+[master (root-commit) 20d6bb3] version1
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git add .
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git commit -m "version2"
+[master 803e179] version2
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git add .
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git commit -m "version3"
+[master fac58fa] version3
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+* commit fac58fa8e12442aa8fdfead236453793f329170a (HEAD -> master)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:56:04 2026 +0800
+|
+|     version3
+|
+* commit 803e17906b2475ce92ce939c2a0edcaadb828586
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:55:45 2026 +0800
+|
+|     version2
+|
+* commit 20d6bb386e9b0922987d34b25e3cb7e60b127ca2
+  Author: Battulga-dev <Bataa5917@gmail.com>
+  Date:   Tue Mar 31 16:54:51 2026 +0800
+
+      version1
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git branch feature1
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+* commit fac58fa8e12442aa8fdfead236453793f329170a (HEAD -> master, feature1)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:56:04 2026 +0800
+|
+|     version3
+|
+* commit 803e17906b2475ce92ce939c2a0edcaadb828586
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:55:45 2026 +0800
+|
+|     version2
+|
+* commit 20d6bb386e9b0922987d34b25e3cb7e60b127ca2
+  Author: Battulga-dev <Bataa5917@gmail.com>
+  Date:   Tue Mar 31 16:54:51 2026 +0800
+
+      version1
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git checkout feature1
+Switched to branch 'feature1'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git log --all --graph
+* commit fac58fa8e12442aa8fdfead236453793f329170a (HEAD -> feature1, master)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:56:04 2026 +0800
+|
+|     version3
+|
+* commit 803e17906b2475ce92ce939c2a0edcaadb828586
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:55:45 2026 +0800
+|
+|     version2
+|
+* commit 20d6bb386e9b0922987d34b25e3cb7e60b127ca2
+  Author: Battulga-dev <Bataa5917@gmail.com>
+  Date:   Tue Mar 31 16:54:51 2026 +0800
+
+      version1
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git add .
+g
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git commit -m "feature commit1"
+[feature1 c40e8a4] feature commit1
+ 1 file changed, 1 insertion(+)
+ create mode 100644 feature
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git log --all --graph
+* commit c40e8a4105ce4425cdfb618294c9e4fb52a8ecd2 (HEAD -> feature1)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:01:31 2026 +0800
+|
+|     feature commit1
+|
+* commit fac58fa8e12442aa8fdfead236453793f329170a (master)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:56:04 2026 +0800
+|
+|     version3
+|
+* commit 803e17906b2475ce92ce939c2a0edcaadb828586
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:55:45 2026 +0800
+|
+|     version2
+|
+* commit 20d6bb386e9b0922987d34b25e3cb7e60b127ca2
+  Author: Battulga-dev <Bataa5917@gmail.com>
+  Date:   Tue Mar 31 16:54:51 2026 +0800
+
+      version1
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git add .
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git commit -m "feature commit2"
+[feature1 5a523da] feature commit2
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git log --all --graph
+* commit 5a523da2f3eaeebd9c695baf8cde8770f7a6afc3 (HEAD -> feature1)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:02:52 2026 +0800
+|
+|     feature commit2
+|
+* commit c40e8a4105ce4425cdfb618294c9e4fb52a8ecd2
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:01:31 2026 +0800
+|
+|     feature commit1
+|
+* commit fac58fa8e12442aa8fdfead236453793f329170a (master)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:56:04 2026 +0800
+|
+|     version3
+|
+* commit 803e17906b2475ce92ce939c2a0edcaadb828586
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:55:45 2026 +0800
+|
+|     version2
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git checkout master
+Switched to branch 'master'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+* commit 5a523da2f3eaeebd9c695baf8cde8770f7a6afc3 (feature1)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:02:52 2026 +0800
+|
+|     feature commit2
+|
+* commit c40e8a4105ce4425cdfb618294c9e4fb52a8ecd2
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:01:31 2026 +0800
+|
+|     feature commit1
+|
+* commit fac58fa8e12442aa8fdfead236453793f329170a (HEAD -> master)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:56:04 2026 +0800
+|
+|     version3
+|
+* commit 803e17906b2475ce92ce939c2a0edcaadb828586
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:55:45 2026 +0800
+|
+|     version2
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git add .
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git commit -m "bug fix"
+[master 2b0426c] bug fix
+ 1 file changed, 1 insertion(+)
+ create mode 100644 bugfix
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+* commit 2b0426c9b3c4a9df5d350519c1af2ba5e1f752ac (HEAD -> master)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:05:55 2026 +0800
+|
+|     bug fix
+|
+| * commit 5a523da2f3eaeebd9c695baf8cde8770f7a6afc3 (feature1)
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:02:52 2026 +0800
+| |
+| |     feature commit2
+| |
+| * commit c40e8a4105ce4425cdfb618294c9e4fb52a8ecd2
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:01:31 2026 +0800
+|
+|       feature commit1
+|
+* commit fac58fa8e12442aa8fdfead236453793f329170a
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:56:04 2026 +0800
+|
+|     version3
+|
+* commit 803e17906b2475ce92ce939c2a0edcaadb828586
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:55:45 2026 +0800
+|
+|     version2
+|
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git checkout feature1
+Switched to branch 'feature1'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git log --all --graph
+* commit 2b0426c9b3c4a9df5d350519c1af2ba5e1f752ac (master)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:05:55 2026 +0800
+|
+|     bug fix
+|
+| * commit 5a523da2f3eaeebd9c695baf8cde8770f7a6afc3 (HEAD -> feature1)
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:02:52 2026 +0800
+| |
+| |     feature commit2
+| |
+| * commit c40e8a4105ce4425cdfb618294c9e4fb52a8ecd2
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:01:31 2026 +0800
+|
+|       feature commit1
+|
+* commit fac58fa8e12442aa8fdfead236453793f329170a
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:56:04 2026 +0800
+|
+|     version3
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git add .
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git commit -m "feature done"
+[feature1 af15320] feature done
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git log --all --graph
+* commit af153206d4a9415df8ed2478983e596247656014 (HEAD -> feature1)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:11:13 2026 +0800
+|
+|     feature done
+|
+* commit 5a523da2f3eaeebd9c695baf8cde8770f7a6afc3
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:02:52 2026 +0800
+|
+|     feature commit2
+|
+* commit c40e8a4105ce4425cdfb618294c9e4fb52a8ecd2
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:01:31 2026 +0800
+|
+|     feature commit1
+|
+| * commit 2b0426c9b3c4a9df5d350519c1af2ba5e1f752ac (master)
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:05:55 2026 +0800
+|
+|       bug fix
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git log --all --graph
+* commit af153206d4a9415df8ed2478983e596247656014 (HEAD -> feature1)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:11:13 2026 +0800
+|
+|     feature done
+|
+* commit 5a523da2f3eaeebd9c695baf8cde8770f7a6afc3
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:02:52 2026 +0800
+|
+|     feature commit2
+|
+* commit c40e8a4105ce4425cdfb618294c9e4fb52a8ecd2
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:01:31 2026 +0800
+|
+|     feature commit1
+|
+| * commit 2b0426c9b3c4a9df5d350519c1af2ba5e1f752ac (master)
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:05:55 2026 +0800
+|
+|       bug fix
+|
+* commit fac58fa8e12442aa8fdfead236453793f329170a
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:56:04 2026 +0800
+|
+|     version3
+|
+* commit 803e17906b2475ce92ce939c2a0edcaadb828586
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:55:45 2026 +0800
+|
+|     version2
+|
+* commit 20d6bb386e9b0922987d34b25e3cb7e60b127ca2
+  Author: Battulga-dev <Bataa5917@gmail.com>
+  Date:   Tue Mar 31 16:54:51 2026 +0800
+
+      version1
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git checkout master
+Switched to branch 'master'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+* commit af153206d4a9415df8ed2478983e596247656014 (feature1)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:11:13 2026 +0800
+|
+|     feature done
+|
+* commit 5a523da2f3eaeebd9c695baf8cde8770f7a6afc3
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:02:52 2026 +0800
+|
+|     feature commit2
+|
+* commit c40e8a4105ce4425cdfb618294c9e4fb52a8ecd2
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:01:31 2026 +0800
+|
+|     feature commit1
+|
+| * commit 2b0426c9b3c4a9df5d350519c1af2ba5e1f752ac (HEAD -> master)
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:05:55 2026 +0800
+|
+|       bug fix
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git merge feature1 -m "Merge feature1"
+Merge made by the 'ort' strategy.
+ feature | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 feature
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+*   commit e33fafbd4a1f93cf15423a4668b6ad0e3bf080e1 (HEAD -> master)
+*   commit e33fafbd4a1f93cf15423a4668b6ad0e3bf080e1 (HEAD -> master)
+|\  Merge: 2b0426c af15320
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:17:06 2026 +0800
+| |
+| |
+| |     Merge feature1
+| |
+| * commit af153206d4a9415df8ed2478983e596247656014 (feature1)
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:11:13 2026 +0800
+| |
+| |     feature done
+| |
+| * commit 5a523da2f3eaeebd9c695baf8cde8770f7a6afc3
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:02:52 2026 +0800
+| |
+| |     feature commit2
+| |
+| * commit c40e8a4105ce4425cdfb618294c9e4fb52a8ecd2
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:01:31 2026 +0800
+| |
+| |     feature commit1
+| |
+* | commit 2b0426c9b3c4a9df5d350519c1af2ba5e1f752ac
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:05:55 2026 +0800
+|
+|       bug fix
+|
+* commit fac58fa8e12442aa8fdfead236453793f329170a
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:56:04 2026 +0800
+|
+|     version3
+|
+* commit 803e17906b2475ce92ce939c2a0edcaadb828586
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 16:55:45 2026 +0800
+|
+|     version2
+|
+* commit 20d6bb386e9b0922987d34b25e3cb7e60b127ca2
+  Author: Battulga-dev <Bataa5917@gmail.com>
+  Date:   Tue Mar 31 16:54:51 2026 +0800
+
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git branch conflict
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+*   commit e33fafbd4a1f93cf15423a4668b6ad0e3bf080e1 (HEAD -> master, conflict)
+|\  Merge: 2b0426c af15320
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:17:06 2026 +0800
+| |
+| |     Merge feature1
+| |
+| * commit af153206d4a9415df8ed2478983e596247656014 (feature1)
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:11:13 2026 +0800
+| |
+| |     feature done
+| |
+| * commit 5a523da2f3eaeebd9c695baf8cde8770f7a6afc3
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:02:52 2026 +0800
+| |
+| |     feature commit2
+| |
+| * commit c40e8a4105ce4425cdfb618294c9e4fb52a8ecd2
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:01:31 2026 +0800
+| |
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git checkout conflict
+Switched to branch 'conflict'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (conflict)
+$ git add .
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (conflict)
+$ git commit -m "conflict1"
+[conflict a4e61fd] conflict1
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (conflict)
+$ git log --all --graph
+* commit a4e61fdb9ed71c17820ff72308f9b62d1ef98348 (HEAD -> conflict)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:21:17 2026 +0800
+|
+|     conflict1
+|
+*   commit e33fafbd4a1f93cf15423a4668b6ad0e3bf080e1 (master)
+|\  Merge: 2b0426c af15320
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:17:06 2026 +0800
+| |
+| |     Merge feature1
+| |
+| * commit af153206d4a9415df8ed2478983e596247656014 (feature1)
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:11:13 2026 +0800
+| |
+| |     feature done
+| |
+| * commit 5a523da2f3eaeebd9c695baf8cde8770f7a6afc3
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:02:52 2026 +0800
+| |
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (conflict)
+$ git checkout master
+Switched to branch 'master'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git add .
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git commit -m "conflict2"
+[master 9afa67b] conflict2
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+* commit 9afa67b787d7f87af7e75a1f9e91bcc9b2f7859a (HEAD -> master)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:23:36 2026 +0800
+|
+|     conflict2
+|
+| * commit a4e61fdb9ed71c17820ff72308f9b62d1ef98348 (conflict)
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:21:17 2026 +0800
+|
+|       conflict1
+|
+*   commit e33fafbd4a1f93cf15423a4668b6ad0e3bf080e1
+|\  Merge: 2b0426c af15320
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:17:06 2026 +0800
+| |
+| |     Merge feature1
+| |
+| * commit af153206d4a9415df8ed2478983e596247656014 (feature1)
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:11:13 2026 +0800
+| |
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git merge conflict -m "Merge conflict"
+Auto-merging feature
+CONFLICT (content): Merge conflict in feature
+Automatic merge failed; fix conflicts and then commit the result.
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master|MERGING)
+$ git add .
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master|MERGING)
+$ git commit -m "Merge conflict resolved"
+[master 90c70dd] Merge conflict resolved
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+*   commit 90c70ddf0c973ca0d3169ffc3a7d91fec98be4ec (HEAD -> master)
+|\  Merge: 9afa67b a4e61fd
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:29:41 2026 +0800
+| |
+| |     Merge conflict resolved
+| |
+| * commit a4e61fdb9ed71c17820ff72308f9b62d1ef98348 (conflict)
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:21:17 2026 +0800
+| |
+| |     conflict1
+| |
+* | commit 9afa67b787d7f87af7e75a1f9e91bcc9b2f7859a
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:23:36 2026 +0800
+|
+|       conflict2
+|
+*   commit e33fafbd4a1f93cf15423a4668b6ad0e3bf080e1
+|\  Merge: 2b0426c af15320
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:17:06 2026 +0800
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git branch new-feature
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+*   commit 90c70ddf0c973ca0d3169ffc3a7d91fec98be4ec (HEAD -> master, new-feature)
+|\  Merge: 9afa67b a4e61fd
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:29:41 2026 +0800
+| |
+| |     Merge conflict resolved
+| |
+| * commit a4e61fdb9ed71c17820ff72308f9b62d1ef98348 (conflict)
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:21:17 2026 +0800
+| |
+| |     conflict1
+| |
+* | commit 9afa67b787d7f87af7e75a1f9e91bcc9b2f7859a
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:23:36 2026 +0800
+|
+|       conflict2
+|
+*   commit e33fafbd4a1f93cf15423a4668b6ad0e3bf080e1
+|\  Merge: 2b0426c af15320
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:17:06 2026 +0800
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git checkout new-feature
+Switched to branch 'new-feature'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (new-feature)
+$ git log --all --graph
+*   commit 90c70ddf0c973ca0d3169ffc3a7d91fec98be4ec (HEAD -> new-feature, master)
+|\  Merge: 9afa67b a4e61fd
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:29:41 2026 +0800
+| |
+| |     Merge conflict resolved
+| |
+| * commit a4e61fdb9ed71c17820ff72308f9b62d1ef98348 (conflict)
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:21:17 2026 +0800
+| |
+| |     conflict1
+| |
+* | commit 9afa67b787d7f87af7e75a1f9e91bcc9b2f7859a
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:23:36 2026 +0800
+|
+|       conflict2
+|
+*   commit e33fafbd4a1f93cf15423a4668b6ad0e3bf080e1
+|\  Merge: 2b0426c af15320
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:17:06 2026 +0800
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (new-feature)
+$ git add .
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (new-feature)
+$ git commit -m "new feature"
+[new-feature 9037e9f] new feature
+ 1 file changed, 1 insertion(+)
+ create mode 100644 new-feature
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (new-feature)
+$ git remote add origin https://github.com/Battulga-dev/Git-tutorial3.git
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (new-feature)
+$ git checkout master
+Switched to branch 'master'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git push origin master
+Enumerating objects: 32, done.
+Counting objects: 100% (32/32), done.
+Delta compression using up to 24 threads
+Compressing objects: 100% (19/19), done.
+Writing objects: 100% (32/32), 2.60 KiB | 887.00 KiB/s, done.
+Total 32 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), done.
+To https://github.com/Battulga-dev/Git-tutorial3.git
+ * [new branch]      master -> master
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git checkout new-feature
+Switched to branch 'new-feature'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (new-feature)
+$ git push origin new-feature
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 24 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 281 bytes | 281.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote:
+remote: Create a pull request for 'new-feature' on GitHub by visiting:
+remote:      https://github.com/Battulga-dev/Git-tutorial3/pull/new/new-feature
+remote:
+To https://github.com/Battulga-dev/Git-tutorial3.git
+ * [new branch]      new-feature -> new-feature
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (new-feature)
+$ git fetch
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 886 bytes | 443.00 KiB/s, done.
+From https://github.com/Battulga-dev/Git-tutorial3
+   90c70dd..1831264  master     -> origin/master
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (new-feature)
+$ git log --all --graph
+*   commit 1831264343d98f0a6cab506313abed86d76548f5 (origin/master, origin/HEAD)
+|\  Merge: 90c70dd 9037e9f
+| | Author: Battulga-dev <bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:45:59 2026 +0800
+| |
+| |     Merge pull request #1 from Battulga-dev/new-feature
+| |
+| |     new feature
+| |
+| * commit 9037e9f3affea8b0879bf6fca57b5b673d231ce8 (HEAD -> new-feature, origin/new-feature)
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:36:53 2026 +0800
+|
+|       new feature
+|
+*   commit 90c70ddf0c973ca0d3169ffc3a7d91fec98be4ec (master)
+|\  Merge: 9afa67b a4e61fd
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:29:41 2026 +0800
+| |
+| |     Merge conflict resolved
+| |
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (new-feature)
+$ git checkout master
+Switched to branch 'master'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git pull
+There is no tracking information for the current branch.
+Please specify which branch you want to merge with.
+See git-pull(1) for details.
+
+    git pull <remote> <branch>
+
+If you wish to set tracking information for this branch you can do so with:
+
+    git branch --set-upstream-to=origin/<branch> master
+
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git pull origin master
+From https://github.com/Battulga-dev/Git-tutorial3
+ * branch            master     -> FETCH_HEAD
+Updating 90c70dd..1831264
+Fast-forward
+ new-feature | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 new-feature
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+*   commit 1831264343d98f0a6cab506313abed86d76548f5 (HEAD -> master, origin/master, origin/HEAD)
+|\  Merge: 90c70dd 9037e9f
+| | Author: Battulga-dev <bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:45:59 2026 +0800
+| |
+| |     Merge pull request #1 from Battulga-dev/new-feature
+| |
+| |     new feature
+| |
+| * commit 9037e9f3affea8b0879bf6fca57b5b673d231ce8 (origin/new-feature, new-feature)
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:36:53 2026 +0800
+|
+|       new feature
+|
+*   commit 90c70ddf0c973ca0d3169ffc3a7d91fec98be4ec
+|\  Merge: 9afa67b a4e61fd
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:29:41 2026 +0800
+| |
+| |     Merge conflict resolved
+| |
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git branch feature1
+fatal: a branch named 'feature1' already exists
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git branch -D feature1
+Deleted branch feature1 (was af15320).
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git branch feature1
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git log --all --graph
+*   commit 1831264343d98f0a6cab506313abed86d76548f5 (HEAD -> master, origin/master, origin/HEAD, feature1)
+|\  Merge: 90c70dd 9037e9f
+| | Author: Battulga-dev <bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:45:59 2026 +0800
+| |
+| |     Merge pull request #1 from Battulga-dev/new-feature
+| |
+| |     new feature
+| |
+| * commit 9037e9f3affea8b0879bf6fca57b5b673d231ce8 (origin/new-feature, new-feature)
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:36:53 2026 +0800
+|
+|       new feature
+|
+*   commit 90c70ddf0c973ca0d3169ffc3a7d91fec98be4ec
+|\  Merge: 9afa67b a4e61fd
+| | Author: Battulga-dev <Bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:29:41 2026 +0800
+| |
+| |     Merge conflict resolved
+| |
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git checkout feature1
+gitM    feature
+Switched to branch 'feature1'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git add .
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git commit -m "feature1"
+[feature1 37aecf5] feature1
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git log --all --graph
+* commit 37aecf58b3fd03382a557197674c53d778424744 (HEAD -> feature1)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 17:58:31 2026 +0800
+|
+|     feature1
+|
+*   commit 1831264343d98f0a6cab506313abed86d76548f5 (origin/master, origin/HEAD, master)
+|\  Merge: 90c70dd 9037e9f
+| | Author: Battulga-dev <bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:45:59 2026 +0800
+| |
+| |     Merge pull request #1 from Battulga-dev/new-feature
+| |
+| |     new feature
+| |
+| * commit 9037e9f3affea8b0879bf6fca57b5b673d231ce8 (origin/new-feature, new-feature)
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:36:53 2026 +0800
+|
+|       new feature
+|
+*   commit 90c70ddf0c973ca0d3169ffc3a7d91fec98be4ec
+|\  Merge: 9afa67b a4e61fd
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git checkout master
+Switched to branch 'master'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git branch feature2
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (master)
+$ git checkout feature2
+Switched to branch 'feature2'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature2)
+$ git add .
+git
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature2)
+$ git commit -m "feature2"
+[feature2 23761a6] feature2
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature2)
+$ git log --all --graph
+* commit 23761a68a6106767d6e83f75181d75af2756a3ea (HEAD -> feature2)
+| Author: Battulga-dev <Bataa5917@gmail.com>
+| Date:   Tue Mar 31 18:00:22 2026 +0800
+|
+|     feature2
+|
+| * commit 37aecf58b3fd03382a557197674c53d778424744 (feature1)
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+|   Date:   Tue Mar 31 17:58:31 2026 +0800
+|
+|       feature1
+|
+*   commit 1831264343d98f0a6cab506313abed86d76548f5 (origin/master, origin/HEAD, master)
+|\  Merge: 90c70dd 9037e9f
+| | Author: Battulga-dev <bataa5917@gmail.com>
+| | Date:   Tue Mar 31 17:45:59 2026 +0800
+| |
+| |     Merge pull request #1 from Battulga-dev/new-feature
+| |
+| |     new feature
+| |
+| * commit 9037e9f3affea8b0879bf6fca57b5b673d231ce8 (origin/new-feature, new-feature)
+|/  Author: Battulga-dev <Bataa5917@gmail.com>
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature2)
+$ git push origin feature2
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 24 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 336 bytes | 336.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'feature2' on GitHub by visiting:
+remote:      https://github.com/Battulga-dev/Git-tutorial3/pull/new/feature2
+remote:
+To https://github.com/Battulga-dev/Git-tutorial3.git
+ * [new branch]      feature2 -> feature2
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature2)
+$ git checkout feature1
+Switched to branch 'feature1'
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$ git push origin feature1
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 24 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 335 bytes | 335.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'feature1' on GitHub by visiting:
+remote:      https://github.com/Battulga-dev/Git-tutorial3/pull/new/feature1
+remote:
+To https://github.com/Battulga-dev/Git-tutorial3.git
+ * [new branch]      feature1 -> feature1
+
+Tech Mech@DESKTOP-JA81K3C MINGW64 ~/desktop/git-tutorial3 (feature1)
+$
